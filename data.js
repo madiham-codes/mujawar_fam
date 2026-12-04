@@ -1610,7 +1610,7 @@ const data = [
         gender: 'male',
         fid: 225,
         mid: 229,
-        pid: [343]
+        pids: [343]
     },
     {
         id: 233,
@@ -2383,19 +2383,19 @@ const data = [
         id: 343,
         name: 'Madiha',
         gender: 'female',
-        pid: [232]
+        pids: [232]
     },
     {
         id: 344,
         name: 'Saniya Nuha',
         gender: 'female',
-        pid: [233]
+        pids: [233]
     },
     {
         id: 345,
         name: 'Abdul Hannan',
         gender: 'male',
-        pid: [178]
+        pids: [178]
     },
    
 ];
