@@ -2384,19 +2384,19 @@ const data = [
         id: 343,
         name: 'Madiha',
         gender: 'female',
-        pids: [232]
+        pids: [232],
     },
     {
         id: 344,
         name: 'Saniya Nuha',
         gender: 'female',
-        pids: [233]
+        pids: [233],
     },
     {
         id: 345,
         name: 'Abdul Hannan',
         gender: 'male',
-        pids: [178]
+        pids: [178],
     },
    
 ];
